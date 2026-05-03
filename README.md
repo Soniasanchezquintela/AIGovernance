@@ -1,2 +1,22 @@
 # AIGovernance
 Ongoing research on AI Governance and Strategy 
+Here's a 5-paragraph blog summary of the state of the art in AI governance research:
+
+---
+
+The State of AI Governance Research: Where We Stand in 2026 
+
+From Principles to Enforcement
+AI governance has undergone a dramatic transformation in just a few years. For most of the last decade, AI governance was treated as a matter of intent — enterprises articulated ethical principles, created review committees, and relied on internal guidelines to manage risk. That approach stopped working in 2025, when regulators around the world moved from guidance to enforcement, making what had been voluntary now mandatory. The field has matured into a proper discipline: by the end of 2025, the number of related academic papers exceeded 8,000, reflecting how urgently the rapid deployment of large language models in real-world applications has prompted governance discussions.
+
+The EU AI Act as a Global Benchmark
+The most consequential regulatory development is the EU AI Act, which has emerged as the world's first comprehensive binding framework. The Act establishes a classification of AI systems based on their potential risks, outlines obligations for commercial AI providers, and creates an AI Office to provide guidance and manage AI-related risks — while also establishing transparency requirements such as metadata and watermarking for AI-generated content. The Act entered into force on 1 August 2024 and will be fully applicable by August 2026, with prohibited AI practices already enforceable since February 2025 and rules for high-risk AI systems embedded in regulated products having an extended transition until 2027. Research reviews consistently find this framework to be the most cited reference point in the academic governance literature.
+
+Diverging Global Models
+Beyond Europe, governance philosophies diverge sharply. The United States favors a decentralized, innovation-led model relying on agency enforcement and voluntary frameworks through institutions like the FTC and NIST, prioritizing flexibility and self-regulation. China's approach, by contrast, is state-driven and tightly integrated with national strategy, combining innovation support with extensive compliance mechanisms to ensure alignment with state policy objectives. China released its AI Governance Framework 2.0 in September 2025, presenting a distinct philosophy of risk management that contrasts sharply with the EU's rights-based model. Researchers note that bridging these divergent approaches is one of the central challenges of international AI governance today.
+
+The Agentic AI Governance Gap
+A critical emerging research frontier is the governance of *agentic* AI — systems that can act autonomously, not just generate text. As enterprises deploy agentic AI capable of executing tasks autonomously, liability increasingly centers on actions rather than outputs. Scheduling agents that commit resources, clinical systems that prioritize patients, and financial agents that initiate transactions introduce a fundamentally different risk profile, and in 2026 regulators and courts are beginning to clarify responsibility when these systems act with limited human oversight. Yet governance is struggling to keep pace: only one in five companies has a mature model for governance of autonomous AI agents, even as agentic AI usage is poised to rise sharply.
+
+Research Gaps and the Road Ahead
+Despite significant progress, the research literature reveals persistent blind spots. Reviews find that transparency and accountability are the most cited governance principles, yet few studies detail actionable governance mechanisms or stakeholder strategies, with limited empirical validation and inclusivity. A key structural tension is that corporate AI research teams have become tightly integrated with product teams, with research findings increasingly kept internal, and alignment research sometimes overlooking dangerous side-effects such as sycophancy and degraded answer quality. Efforts like MIT's AI Risk Repository — now cataloguing over 1,600 classified risks across more than 1,000 governance documents — represent a push toward more systematic, cross-dataset analysis to close these gaps. The consensus in the field is clear: technical safety and policy governance must be developed in tandem, not in isolation. Next chapter: AI Accesibility and Governance in Africa.   
